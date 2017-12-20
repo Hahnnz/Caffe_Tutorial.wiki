@@ -3,16 +3,40 @@ Caffe 튜토리얼에 오신 것을 환영합니다!
 
 해당 튜토리얼은 Caffe 공식사이트에서 제공하고 있는 내용을 기본적으로 하고 작성자가 개발하면서 참고한 여러가지 경험>    들에 기반하여 작성되었습니다.
  
-## 0. [Caffe 설치 방법](https://github.com/Hahnnz/Caffe_Tutorial/wiki/0.-Caffe-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95    )
-Caffe를 시작하기에 앞서 Caffe를 설치할 수 있어야합니다. 해당 튜토리얼은 기본적으로 다음과 같은 환경을 사용합니다.
-* OS : Ubuntu 16.04 LTS
-* Python : 2.7
+## Caffe 자료 - ver.Kor
+* 1.튜토리얼 자료 : [Caffe Tutorial (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Documentation-:-Caffe-Tutorial-(Kor))
 
-## 1. [Caffe 체험해보기](https://github.com/Hahnnz/Caffe_Tutorial/wiki/1.-Caffe-%EC%B2%B4%ED%97%98%ED%95%B4%EB%B3%B4%EA%B8%B0)
-Caffe의 기본적인 기능들을 먼저 사용해봄으로써 앞으로 튜토리얼을 진행하는데 이해도를 높입니다.
+  Practical guide and framework reference.
+* 2.Model Zoo : [Caffe Model Zoo (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Documentation-:-Caffe-Model-Zoo-(Kor))
 
-## 2. [Caffe의 내부 알아보기](https://github.com/Hahnnz/Caffe_Tutorial/wiki/2.-Caffe%EC%9D%98-%EB%82%B4%EB%B6%80-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0)
-Caffe는 기본적으로 blob(Binary Large Object)라는 데이터 단위로 이루어져 있습니다.
-Net(망)은 간단하게 Layer(계층)을 쌓아올리는 방식으로 일반 평서문같은 간단한 코딩으로 프로그래밍 언어를 깊게 알지 못하더라도 쉽게 코딩할 수 있을 것입니다.
+  BVLC suggests a standard distribution format for Caffe models, and provides trained models.
 
-## 3.
+
+
+
+## Caffe Examples - ver.Kor
+All of below examples also provided translation for Korean. link for original ones are on translated title beside
+* 1.ImageNet Tutorial : [Brewing ImageNet (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Example-:-1.Brewing-ImageNet-(Kor))
+
+  Train and test "CaffeNet" on ImageNet data.
+* 2.LeNet MNIST Tutorial : [Training LeNet on MNIST with Caffe (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Example-:-2.Training-LeNet-on-MNIST-with-Caffe-(Kor)) 
+
+  Train and test "LeNet" on the MNIST handwritten digit data.
+* 3.CIFAR-10 tutorial : [Alex’s CIFAR-10 tutorial, Caffe style (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Example-:-3.Alex%E2%80%99s-CIFAR-10-tutorial,-Caffe-style-(Kor))
+
+ Train and test Caffe on CIFAR-10 data.
+* 4.Fine-tuning for style recognition : [Fine-tuning CaffeNet for Style Recognition on “Flickr Style” Data (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Example-:-4.Fine-tuning-CaffeNet-for-Style-Recognition-on-%E2%80%9CFlickr-Style%E2%80%9D-Data-(Kor))
+
+  Fine-tune the ImageNet-trained CaffeNet on the "Flickr Style" dataset.
+* 5.Feature extraction with Caffe C++ code : [Extracting Features (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Example-:-5.Extracting-Features-(Kor))
+
+  Extract CaffeNet / AlexNet features using the Caffe utility.
+* 6.CaffeNet C++ Classification example : [Classifying ImageNet: using the C++ API (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Example-:-6.Classifying-ImageNet:-using-the-C---API-(Kor))
+
+  A simple example performing image classification using the low-level C++ API.
+* 7.Web demo : [Web Demo (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Example-:-7.Web-Demo-(Kor))
+
+  Image classification demo running as a Flask web server.
+* 8.Siamese Network Tutorial : [Siamese Network Training with Caffe (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Example-:-8.Siamese-Network-Training-with-Caffe-(Kor))
+
+  Train and test a siamese network on MNIST data.
