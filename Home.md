@@ -6,8 +6,9 @@ Caffe 튜토리얼에 오신 것을 환영합니다!
 ## Caffe 자료 - ver.Kor
 * 1.튜토리얼 자료 : [Caffe Tutorial (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Documentation-:-Caffe-Tutorial-(Kor))
 
-  Practical guide and framework reference.
-* 2.Model Zoo : [Caffe Model Zoo (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Documentation-:-Caffe-Model-Zoo-(Kor))
+  실제 Caffe Framework를 공부하는테 필요한 튜토리얼 자료입니다.
+
+* 2.Model 동물원 : [Caffe Model Zoo (Kor)](https://github.com/ys7yoo/BrainCaffe/wiki/Caffe-Documentation-:-Caffe-Model-Zoo-(Kor))
 
   BVLC suggests a standard distribution format for Caffe models, and provides trained models.
 
